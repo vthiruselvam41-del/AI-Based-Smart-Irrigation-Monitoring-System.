@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class SmartIrrigation {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Soil Moisture Level: ");
+        int moisture = sc.nextInt();
+
+        if (moisture < 40) {
+            System.out.println("Soil is Dry");
+            System.out.println("Water Pump ON");
+        } 
+        else {
+            System.out.println("Soil Moisture is Sufficient");
+            System.out.println("Water Pump OFF");
+        }
+
+        sc.close();
+    }
+}
